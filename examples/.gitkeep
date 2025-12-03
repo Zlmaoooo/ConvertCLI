@@ -1,0 +1,10 @@
+# Keep this directory for example/sample files
+# Add test files here for testing the converter
+
+# Example structure:
+# examples/
+#   sample.jpg
+#   sample.png
+#   sample.pdf
+#   sample.docx
+#   sample.txt

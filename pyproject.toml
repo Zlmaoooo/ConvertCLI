@@ -1,0 +1,86 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "file-converter-cli"
+version = "1.0.0"
+description = "A free, open-source terminal-based file converter supporting PDF, images, documents, and more"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+keywords = ["file-converter", "pdf", "image-converter", "cli", "batch-converter"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+    "Topic :: Office/Business",
+    "Topic :: Utilities",
+]
+
+dependencies = [
+    "typer[all]>=0.9.0",
+    "rich>=13.7.0",
+    "questionary>=2.0.0",
+    "Pillow>=10.1.0",
+    "pypdf>=3.17.0",
+    "pdf2docx>=0.5.6",
+    "img2pdf>=0.5.1",
+    "reportlab>=4.0.0",
+    "python-docx>=1.1.0",
+    "openpyxl>=3.1.0",
+    "python-magic-bin>=0.4.14; platform_system=='Windows'",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "black>=23.12.0",
+    "mypy>=1.7.0",
+    "flake8>=6.1.0",
+]
+advanced = [
+    "pypandoc>=1.12",
+    "opencv-python>=4.8.0",
+    "pandas>=2.1.0",
+    "markdown>=3.5.0",
+    "beautifulsoup4>=4.12.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/yourusername/file-converter-cli"
+Repository = "https://github.com/yourusername/file-converter-cli"
+Issues = "https://github.com/yourusername/file-converter-cli/issues"
+
+[project.scripts]
+file-converter = "src.main:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.black]
+line-length = 100
+target-version = ['py38', 'py39', 'py310', 'py311']
+
+[tool.mypy]
+python_version = "3.8"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

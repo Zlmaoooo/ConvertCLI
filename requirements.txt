@@ -1,0 +1,33 @@
+# Core CLI Framework
+typer[all]==0.20.0
+rich==13.7.0
+questionary==2.0.1
+
+# Image Processing
+Pillow==10.1.0
+
+# PDF Operations
+pypdf==3.17.0
+pdf2docx==0.5.6
+img2pdf==0.5.1
+reportlab==4.0.7
+
+# Document Conversion
+python-docx==1.1.0
+openpyxl==3.1.2
+
+# File Type Detection (Windows compatible)
+python-magic-bin==0.4.14; platform_system=='Windows'
+
+# Optional: Advanced Features
+# pypandoc==1.12  # Requires Pandoc installation
+# opencv-python==4.8.1.78
+# pandas==2.1.4
+# markdown==3.5.1
+# beautifulsoup4==4.12.2
+
+# Development Tools (optional)
+# pytest==7.4.3
+# black==23.12.1
+# mypy==1.7.1
+# flake8==6.1.0
